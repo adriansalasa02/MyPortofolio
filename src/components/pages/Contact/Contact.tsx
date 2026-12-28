@@ -27,12 +27,12 @@ const Contact=()=>{
                     ))}
                 </div>
                 <form className={styles.form}>
-                <div>                    
-                    <div className={styles.input}>
-                        <Input id="vMail" label='Mail' name="vMail" placeholder="Insert Email" required />                        
-                    </div>
+                <div>                         
                     <div className={styles.input}>
                         <Input id="subject" label='subject' name="subject" placeholder="Insert subject" required />                        
+                    </div>
+                    <div className={styles.input}>
+                        <Input id="vMail" label='Mail' name="vMail" placeholder="Insert Email" required />                        
                     </div>
                     <div className={styles.input}>
                         <Input id="message" label='message' name="message" placeholder="Insert Message" required />                        
