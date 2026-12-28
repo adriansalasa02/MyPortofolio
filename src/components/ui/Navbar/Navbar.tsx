@@ -16,7 +16,7 @@ function Navbar(){
                     <li className={styles.navCol}> <Link to="/portofolio" className={styles.navLink}>Home</Link></li>
                     <li className={styles.navCol}> <Link to="/skills" className={styles.navLink}>Skills</Link></li>
                     {/* <li className={styles.navCol}> <Link to="/orders" className={styles.navLink}>Order</Link> </li> */}
-                    <li className={styles.navCol}> <Link to="/project" className={styles.navLink}>Project</Link></li>
+                    <li className={styles.navCol}> <Link to="/project" className={styles.navLink}>Works</Link></li>
                     <li className={styles.navCol}> <Link to="/contact" className={styles.navLink}>Contact</Link></li>
                 </ul>
             </div>
