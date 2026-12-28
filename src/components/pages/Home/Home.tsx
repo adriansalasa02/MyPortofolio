@@ -4,13 +4,13 @@ import styles from './Home.module.css'
 import Navbar from '../../ui/Navbar';
 
 const Home = ()=> {
-const auth=localStorage.getItem('auth');
+
     return(
         <main className={styles.home}>
             <section className={styles.textInput}>
-            <div >
-                <h1 >Hello, I'm</h1>
-                <h1 >Adrian Salasa</h1>                        
+            <div className={styles.opening}>
+                <h1 className={styles.txtTitle}>Hello, I'm <span style={{color:'#5e3bee'}}>Adrian</span></h1>
+                <h2 className={styles.txtSubTitle}>FullStack Developer</h2>                        
             </div>
             </section>
             <section className={styles.textP}>
@@ -19,19 +19,11 @@ const auth=localStorage.getItem('auth');
                     crafted code and user-centric design   
                 </p>  
             <div className={styles.bMargin}>
-                <Button color='primary'>Hire me</Button>
+                <Button className={styles.vWorks}>View Works</Button>
+                <Button className={styles.colButton}>Hire me</Button>
             </div> 
             </section>
-                <Navbar />
-             {/* {auth ? 
-                <Link to="/orders">
-                    <Button>Lets Order..!</Button>
-                </Link>
-                : 
-                <Link to="/login">
-                    <Button>Login</Button>
-                </Link>
-            } */}
+                <Navbar />            
         </main>
     )
 }

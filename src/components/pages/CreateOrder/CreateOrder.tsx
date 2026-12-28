@@ -17,11 +17,12 @@ const CreateOrder=()=>{
        useEffect(()=>{            
             const fetchOrders=async()=>{
                 const result=await getMenus(searchParams.get('category') as string);                   
-                setMenus(result.data);                
+                setMenus(result.data);                                                
             }
-            fetchOrders();                                 
+            fetchOrders();                                                         
         }, [searchParams.get('category')]);
-
+        console.log('menus:', menus)
+    
     const handleAddToCart=(type:string, id:string, name:string)=>{
         const itemIsInCart=carts.find((item:ICart)=>(item.menuId===id))
         
@@ -81,7 +82,7 @@ const CreateOrder=()=>{
                 </div>
                 <div className={styles.list}>
                     {menus.map((item:IMenu)=>(
-                        <div className={styles.item} key={item.id}>
+                        <div className={styles.item} key={item.id}>                            
                             <img src={item.image_url} alt={item.name} className={styles.image} />
                             <h2>{item.name}</h2>                            
                             <h5>{item.description}</h5>
@@ -97,7 +98,7 @@ const CreateOrder=()=>{
                 <div>
                     <div className={styles.header}>
                         <h2 className={styles.title}>Customer Information</h2>
-                        <Link to="/orders">
+                        <Link to="/portofolio">
                         <Button color='secondary'>Cancel</Button>
                         </Link>
                     </div>

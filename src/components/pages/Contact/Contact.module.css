@@ -1,0 +1,103 @@
+    .titleSkill{
+        margin-top: 8rem;                
+        font-size: 3rem; 
+        line-height: 5rem;        
+        /* color: rgb(59 130 246); */
+        color: #5e3bee;
+        font-family: serif;
+        font-weight: 700;
+        align-items: center;
+        display: flex;
+        justify-content: left;              
+        margin-bottom: 1rem;
+        margin-left: 11rem;
+    }
+
+    .textInput2{
+        z-index: 50;
+        margin-left: -2rem;
+        background-color:'#5e3bee';
+    }
+
+    .paragraph{
+        margin-left: 11rem;
+        display: flex;
+        justify-content: space-between; 
+        font-size: 1.5rem;
+        font-family: serif;
+        font-weight: 150;
+
+    .spanItem{
+        margin-left: 1.5rem;    
+        margin-top: -2.5rem;
+        display: flex;
+        align-items: center;
+    }
+
+    .imgContact{
+        width: 70px;
+        height: 50px;
+        object-fit: fill;        
+        margin-top: 2rem;
+        margin-left: -3rem;
+    }
+    
+    
+    }
+
+    
+
+.form{
+    box-shadow: 0px 0px 0px 4px rgba(0, 0, 0, 0.1);
+    height: fit-content;    
+    position: sticky;
+    top: 20px;
+    padding: 24px;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-left: 50rem;
+    margin-top: -22rem;
+
+    @media screen and (min-width:768px) {
+        width: 30%;
+    }
+
+    .header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 16px;
+
+        .title{
+            font-size: 24px;
+        }
+    }
+
+    .input{
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+        background-color: #f7f7f7;
+        border-radius: 16px;
+        border-style: none;
+    }
+
+    .btnSubmit{
+        width: min-content;
+    }
+
+    .myContact{
+        margin-left: 300rem;
+    }
+
+    /* .imgContact{
+        width: 100px;
+        height: 50px;
+        object-fit: contain;        
+    } */
+
+    
+}

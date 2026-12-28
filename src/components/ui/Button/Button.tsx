@@ -4,8 +4,13 @@ interface PropTypes{
     type?:'button'|'submit'|'reset';
     children:string;
     onClick?:()=> void;
-    className?:'string';
-    color?:'primary'|'secondary'
+    className?:string;
+    color?:'primary'|'secondary';
+    onMouseOver?:()=>void;
+    onMouseOut?:()=>void;
+    onMouseEnter?:()=>void;
+    onMouseLeave?:()=>void;
+    buttonColor?:boolean;
 
 }
 const Button = (props:PropTypes)=>{

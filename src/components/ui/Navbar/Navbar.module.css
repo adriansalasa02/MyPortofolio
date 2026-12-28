@@ -23,7 +23,8 @@
 
 /* Navbar container */
 .navbar {
-  background-color: rgba(245, 243, 242, 0.85);
+  /* background-color: rgba(245, 243, 242, 0.85); */
+  background-color: var(--bg-white);
   color: var(--text-color);
   height: var(--navbar-height);
   width: 100%;
@@ -36,6 +37,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  box-shadow: 0 0.5333px 80px 0 rgba(0, 0, 0, 0.1);    
 }
 
 .navbarcontainer {
@@ -52,6 +54,7 @@
 .navbarmenu {
   display: flex;
   list-style: none;
+  margin-left: 3rem;
 }
 
 .navbarmenu li {
@@ -192,14 +195,14 @@
   align-items: center;
   padding: 1rem 2rem;
   background-color: #1e293b;
-  color: #ffffff;
+  color: #ffffff;  
 }
 /* Align items horizontally inside the left and right groups */
 .navbarLeft{
   display: flex;
   align-items: right;
   gap: 2rem;
-  margin-left: 120px;
+  margin-left: 3rem;
 
 }
 .navbarRight {
@@ -217,3 +220,19 @@
   padding: 0;
   align-items: center;
 }
+
+.navbar .navCol{
+    display: inline-block;
+    
+}
+
+.navbar .navCol:hover{    
+  padding: 10px 15px;
+  background-color: cornflowerblue;  
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.navbar .navCol:hover .navLink{
+  color: #fff;
+}  

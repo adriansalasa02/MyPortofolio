@@ -3,5 +3,115 @@
         font-family: 'Poppins';
         font-weight: 'SemiBold';
         font-size: 20px;
-        margin-top: 50px;
+        margin-top: 150px;
+    }
+
+    .textInput2{
+        z-index: 50;
+    }
+
+    .gridColorDiv{
+        display: grid; 
+        grid-template-columns: repeat(1,minmax(0,1fr)); 
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        grid-template-columns: repeat(3,minmax(0,1fr));
+        gap: 1.5rem;        
+        width: 70%; 
+        margin-left: auto; 
+        margin-right: auto; 
+        margin-top: 2.5rem; 
+    }
+
+    .gridColorDivShadow{
+        padding: 1.5rem;
+        border-radius: 0.5rem; 
+        background-color: rgb(38,38,38);         
+        box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);        
+    }
+
+    .fontColor{
+        /* margin-left: 15px; */
+        margin-bottom: 0.5rem; 
+        font-size: 1.25rem; 
+        line-height: 1.75rem; 
+        font-weight: 600; 
+        color: rgb(96,165,250);        
+    }
+
+    .gridColorDiv2{
+        /* margin-left: 15px; */
+        margin-bottom: 0.5rem; 
+        height: 1rem; 
+        width: 100%; 
+        border-radius: 9999px; 
+        background-color: rgb(55,65,81);        
+    }
+
+    .fontColor2{
+        /* margin-left: 15px; */
+        height: 100%; 
+        border-radius: 9999px; 
+        background-color: rgb(59,130,246);
+    }
+
+    .titleSkill{
+        margin-top: 8rem;
+        font-size: 1.5rem; 
+        line-height: 2rem;
+        font-size: 1.875rem; line-height: 2.25rem;        
+        color: rgb(59 130 246);
+        font-family: serif;
+        font-weight: 700;
+        align-items: center;
+        display: flex;
+        justify-content: center;              
+        margin-bottom: 1.5rem;
+    }
+
+
+    .divBtnSkill1{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 2rem;
+    }
+
+    .btnSkill1{
+        z-index: 50;
+        padding-left: 1rem; padding-right: 1rem;
+        padding-top: 0.5rem; padding-bottom: 0.5rem;
+        background-color: transparent;
+        border-radius: 0.5rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: 600;
+        
+    }
+
+    .btnTrue{
+        background-color: aqua;
+    }
+
+    .btnClick{
+        background-color: rgb(37,99,235) ;
+        color: rgb(255,255,255);
+    }
+
+    .btnHover{
+        background-color: rgb(38,38,38) ;
+        color: rgb(59 130 246); 
+        Hover: rgb(30,58,138)
+    }
+
+    .titleFeatured{        
+        font-size: 1.5rem; 
+        line-height: 2rem;
+        font-size: 1.875rem; line-height: 2.25rem;        
+        color: rgb(59 130 246);
+        font-family: serif;
+        font-weight: 700;
+        align-items: center;
+        display: flex;
+        justify-content: center;                     
     }

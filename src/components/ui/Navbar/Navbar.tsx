@@ -7,17 +7,17 @@ function Navbar(){
          <nav className={styles.navbar}>
             <div className={styles.navbarLeft}>
                 <ul className={styles.navbarmenu}>     
-                    <li> <Link to="/"></Link>Adrian</li>                    
+                    <li> <Link to="/portofolio"></Link>Adrian</li>                    
                 </ul>
             </div>
 
             <div className={styles.navbarRight}>
                 <ul className={styles.navbarmenu}>     
-                    <li> <Link to="/home">Home</Link></li>
-                    <li> <Link to="/skills">Skills</Link></li>
-                    <li> <Link to="/orders">Order</Link> </li>
-                    <li> <Link to="/project">Project</Link></li>
-                    <li> <Link to="/contact">Contact</Link></li>
+                    <li className={styles.navCol}> <Link to="/portofolio" className={styles.navLink}>Home</Link></li>
+                    <li className={styles.navCol}> <Link to="/skills" className={styles.navLink}>Skills</Link></li>
+                    <li className={styles.navCol}> <Link to="/orders" className={styles.navLink}>Order</Link> </li>
+                    <li className={styles.navCol}> <Link to="/project" className={styles.navLink}>Project</Link></li>
+                    <li className={styles.navCol}> <Link to="/contact" className={styles.navLink}>Contact</Link></li>
                 </ul>
             </div>
         </nav>
