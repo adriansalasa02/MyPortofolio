@@ -26,10 +26,10 @@
         margin-bottom: 1.5rem;
     }
 
-    .sectionTitle{
-        
+    .sectionTitle{        
         margin-top: 8rem;
         color: var(--heading-color);
+        /* color:  rgba(21, 101, 250, 0.897); */
         font-size: 24px;
         text-align: center;
         font-style: normal;
@@ -38,7 +38,7 @@
         display: flex;
         align-items: flex-start;          
         justify-content: center;   
-        margin-left: 7rem;
+        margin-left: 36.5rem;
     }
     
     .sectionSkill{
@@ -55,7 +55,23 @@
         font-size: 64px;
         font-weight: 700;
         line-height: 77px;
-        margin-left: 7rem;
+        margin-left: 23rem;
+        
+    }
+
+    .lineColor{
+        width: 5rem;
+        height: 0.25rem;
+        @media (min-width: 640px) {
+            .sm\:w-24 {
+                width: 6rem; /* 96px */
+            }
+        }
+        background-color: rgba(21, 101, 250, 0.897);
+        margin-left: 44rem; 
+        margin-right: auto;
+        margin-top: 0.1rem;        
+        border-radius: 9999px;
     }
 
     .portofolioContainer{

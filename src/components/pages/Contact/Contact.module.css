@@ -1,9 +1,13 @@
+    .bgColor{
+        background-color: #f5fcff;
+    }
     .titleSkill{
         margin-top: 8rem;                
         font-size: 3rem; 
         line-height: 5rem;        
         /* color: rgb(59 130 246); */
-        color: #5e3bee;
+        color: rgba(21, 101, 250, 0.897);
+        /* color: #5e3bee; */
         font-family: serif;
         font-weight: 700;
         align-items: center;
@@ -13,10 +17,26 @@
         margin-left: 11rem;
     }
 
+    .lineColor{
+        width: 5rem;
+        height: 0.25rem;
+        @media (min-width: 640px) {
+            .sm\:w-24 {
+                width: 6rem; /* 96px */
+            }
+        }
+        background-color: rgba(21, 101, 250, 0.897);
+        margin-left: 11.5rem; 
+        margin-right: auto;
+        /* margin-top: 1rem; */
+        margin-bottom: 4rem;
+        border-radius: 9999px;
+    }
+
     .textInput2{
         z-index: 50;
         margin-left: -2rem;
-        background-color:'#5e3bee';
+        background-color:'#5e3bee';        
     }
 
     .paragraph{
@@ -58,7 +78,7 @@
     flex-direction: column;
     gap: 16px;
     margin-left: 50rem;
-    margin-top: -22rem;
+    margin-top: -26rem;
 
     @media screen and (min-width:768px) {
         width: 30%;
@@ -83,6 +103,11 @@
         background-color: #f7f7f7;
         border-radius: 16px;
         border-style: none;
+
+        .txtArea{
+            height: 150px;
+            resize: none;
+        }
     }
 
     .btnSubmit{

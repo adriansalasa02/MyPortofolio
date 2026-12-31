@@ -10,19 +10,20 @@ import Navbar from "../components/ui/Navbar";
 import Project from "../components/pages/Project";
 import Contact from "../components/pages/Contact";
 
-const baseURL="Portofolio";
+const baseURL="portofolio";
 const routes:RouteObject[]=[
     
     {
-        path:'/portofolio',
+        // path:'/portofolio/',
+        path:'/'+baseURL+'/',
         element: <Home />        
     },
     {
-        path: '/skills',
+        path: '/'+baseURL+'/skills',
         element:<Skills />
     },
     {
-        path: '/project',
+        path: '/'+baseURL+'/project',
         element:<Project />
     },
     {
@@ -30,7 +31,7 @@ const routes:RouteObject[]=[
         element:<CreateOrder />
     },
     {
-        path: '/contact',
+        path: '/'+baseURL+'/contact',
         element:<Contact />
     }
 

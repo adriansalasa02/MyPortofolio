@@ -57,3 +57,18 @@ export const createOrder=async(payload: {
     })
     return result
 }
+
+export const postComment=async(payload: {
+    vSubject:string,
+    vMail:string, 
+    vMessage:string,
+    access_key:string   
+})=>{    
+    const result=await fetchAPI(`${environment.CAPI_URL}`, {
+        method:'POST',  
+        body:JSON.stringify(payload)
+    })    
+    console.log('result',result.success);
+    if(result.success===true){alert('Done')}
+    return result
+}

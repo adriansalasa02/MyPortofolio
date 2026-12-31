@@ -1,4 +1,8 @@
- .textInput{
+    :root{
+        --heading-color:#282938;
+    }
+
+    .textInput{
         margin-right: 900px;
         font-family: 'Poppins';
         font-weight: 'SemiBold';
@@ -10,16 +14,82 @@
         z-index: 50;
     }
 
+    .sectionTitle{
+        
+        margin-top: 8rem;
+        color: var(--heading-color);
+        font-size: 24px;
+        text-align: center;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 32px;
+        display: flex;
+        align-items: flex-start;          
+        justify-content: center;   
+        margin-left: 1.5rem;
+    }
+
+    .sectionSkillHeading{
+        color: var(--heading-color);
+        font-size: 64px;
+        font-weight: 700;
+        line-height: 77px;
+        margin-left: 25.5rem;
+    }
+
+    .btnColor{
+        padding-left: 1.25rem; 
+        padding-right: 1.25rem;
+
+        @media (min-width: 640px) {
+            .sm\:px-6 {
+                padding-left: 1.5rem;  /* 24px */
+                padding-right: 1.5rem; /* 24px */
+            }
+        }
+
+        padding-top: 0.625rem; 
+        padding-bottom: 0.625rem;
+        border-radius: 9999px;
+        font-weight: 500;
+        font-size: 0.875rem; 
+        line-height: 1.25rem;
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        /* background-color: rgb(250,204,21); */
+        background-color: rgba(21, 101, 250, 0.897);
+        color: #fff;      
+        margin-left: 0.5rem;  
+    }    
+
+    .lineColor{
+        width: 5rem;
+        height: 0.25rem;
+        @media (min-width: 640px) {
+            .sm\:w-24 {
+                width: 6rem; /* 96px */
+            }
+        }
+        background-color: rgba(21, 101, 250, 0.897);
+        margin-left: auto; 
+        margin-right: auto;
+        margin-top: 1rem;
+        margin-bottom: 4rem;
+        border-radius: 9999px;
+    }
+
     .gridColorDiv{
         display: grid; 
         grid-template-columns: repeat(1,minmax(0,1fr)); 
         grid-template-columns: repeat(2,minmax(0,1fr));
         grid-template-columns: repeat(3,minmax(0,1fr));
-        gap: 1.5rem;        
+        gap: 1rem;        
         width: 70%; 
         margin-left: auto; 
         margin-right: auto; 
         margin-top: 2.5rem; 
+        margin-bottom: 2.5rem;
     }
 
     .gridColorDivShadow{
@@ -79,14 +149,22 @@
     .btnSkill1{
         z-index: 50;
         padding-left: 1rem; padding-right: 1rem;
-        padding-top: 0.5rem; padding-bottom: 0.5rem;
-        background-color: transparent;
-        border-radius: 0.5rem;
+        padding-top: 0.5rem; padding-bottom: 0.5rem;        
         display: flex;
         justify-content: center;
         align-items: center;
-        font-weight: 600;
+        font-weight: 600;       
+        background-color: rgba(35, 36, 37, 0.897);
+        color: #fff;        
+        border-radius: 9999px;
+        margin-left: 0.5rem;
         
+    }
+
+     .btnSkill1:hover{
+        background-color: rgba(21, 101, 250, 0.897);
+        color: #fff;        
+        border-radius: 9999px;        
     }
 
     .btnTrue{
@@ -98,11 +176,7 @@
         color: rgb(255,255,255);
     }
 
-    .btnHover{
-        background-color: rgb(38,38,38) ;
-        color: rgb(59 130 246); 
-        Hover: rgb(30,58,138)
-    }
+    
 
     .titleFeatured{        
         font-size: 1.5rem; 

@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 import styles from "./Navbar.module.css";
 
-const baseURL="Portofolio";
-function Navbar(){
+const baseURL="portofolio";
+const Navbar=()=>{
     return(        
          <nav className={styles.navbar}>
             <div className={styles.navbarLeft}>
@@ -13,11 +13,11 @@ function Navbar(){
 
             <div className={styles.navbarRight}>
                 <ul className={styles.navbarmenu}>     
-                    <li className={styles.navCol}> <Link to="/portofolio" className={styles.navLink}>Home</Link></li>
-                    <li className={styles.navCol}> <Link to="/skills" className={styles.navLink}>Skills</Link></li>
+                    <li className={styles.navCol}> <Link to={'/'+baseURL+'/'} className={styles.navLink}>Home</Link></li>
+                    <li className={styles.navCol}> <Link to={'/'+baseURL+'/skills'} className={styles.navLink}>Skills</Link></li>
                     {/* <li className={styles.navCol}> <Link to="/orders" className={styles.navLink}>Order</Link> </li> */}
-                    <li className={styles.navCol}> <Link to="/project" className={styles.navLink}>Works</Link></li>
-                    <li className={styles.navCol}> <Link to="/contact" className={styles.navLink}>Contact</Link></li>
+                    <li className={styles.navCol}> <Link to={'/'+baseURL+'/project'} className={styles.navLink}>Works</Link></li>
+                    <li className={styles.navCol}> <Link to={'/'+baseURL+'/contact'} className={styles.navLink}>Contact</Link></li>
                 </ul>
             </div>
         </nav>
