@@ -6,6 +6,7 @@ import styles from './Contact.module.css';
 import { myContact } from './Contact.constant';
 import { useState, type SubmitEvent } from 'react';
 import { postComment } from '../../../services/order.service';
+import btnStyles from '../../ui/Button/Button.module.css';
 
 const Contact=()=>{
 
@@ -64,7 +65,7 @@ const handleMessage=async(event:SubmitEvent)=>{
                     </div>
                      
                 </div>
-                <Button type="submit" >Submit</Button>
+                <Button type="submit" className={btnStyles.buttonAlternate}>Submit</Button>
             </form>
                 </section>
             <Navbar />

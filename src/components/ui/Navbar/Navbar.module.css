@@ -226,11 +226,11 @@
     
 }
 
-.navbar .navCol:hover{    
-  padding: 10px 15px;
+.navbar .navCol:hover{ 
+  padding: 10px 15px;     
+  border-radius: 9999px;   
   background-color: cornflowerblue;  
-  border-radius: 10px;
-  cursor: pointer;
+  cursor: pointer;  
 }
 
 .navbar .navCol:hover .navLink{

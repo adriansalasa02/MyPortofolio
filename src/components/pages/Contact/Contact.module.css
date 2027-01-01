@@ -47,22 +47,20 @@
         font-family: serif;
         font-weight: 150;
 
-    .spanItem{
-        margin-left: 1.5rem;    
-        margin-top: -2.5rem;
-        display: flex;
-        align-items: center;
-    }
+        .spanItem{
+            margin-left: 1.5rem;    
+            margin-top: -2.5rem;
+            display: flex;
+            align-items: center;
+        }
 
-    .imgContact{
-        width: 70px;
-        height: 50px;
-        object-fit: fill;        
-        margin-top: 2rem;
-        margin-left: -3rem;
-    }
-    
-    
+        .imgContact{
+            width: 70px;
+            height: 50px;
+            object-fit: fill;        
+            margin-top: 2rem;
+            margin-left: -3rem;
+        }        
     }
 
     
@@ -110,8 +108,8 @@
         }
     }
 
-    .btnSubmit{
-        width: min-content;
+    .btnSubmit2{
+        background-color: rgb(59 130 246);
     }
 
     .myContact{

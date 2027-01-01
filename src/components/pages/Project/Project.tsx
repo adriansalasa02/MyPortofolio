@@ -2,7 +2,6 @@ import Navbar from "../../ui/Navbar"
 import styles from './Project.module.css'
 import {projects} from './Projects.constants'
 import type { IProject } from "../../../types/project" 
-import { Link, useNavigate } from "react-router-dom";
 
 const Project=()=>{
     return(        
@@ -23,7 +22,7 @@ const Project=()=>{
                                     <p className={styles.vLink}>Go to URL
                                         {/* {item.proj_url ? <a href={item.proj_url}></a> : `${alert('no active url')}` } */}
                                         <a href={item.proj_url ? item.proj_url:'' }> 
-                                            <img src={item.logo} className={styles.spanImg}/>
+                                            <img src={item.logo} className={styles.spanImg} alt="klik untuk ke URL"/>
                                         </a>
                                     </p>
                                 </div>

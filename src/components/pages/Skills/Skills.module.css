@@ -90,13 +90,22 @@
         margin-right: auto; 
         margin-top: 2.5rem; 
         margin-bottom: 2.5rem;
-    }
+    }    
 
     .gridColorDivShadow{
         padding: 1.5rem;
         border-radius: 0.5rem; 
         background-color: rgb(38,38,38);         
         box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);        
+        transition: transform .3s;
+        box-shadow: .3s;
+    }
+
+    .gridColorDivShadow:hover{
+        transform: translateY(-12px);
+        /* box-shadow: 0 24px 10px rgb(38,38,38);                             */
+        box-shadow: 0 24px 10px rgb(59 130 246);  
+        cursor: pointer
     }
 
     .fontColor{

@@ -18,3 +18,14 @@
     color: #1c1c1c;
     border: 1px solid #1c1c1c;
 }
+
+.buttonAlternate{
+    background-color: rgb(59 130 246);
+    color: #fff;
+    padding: 12px 16px;
+    border-radius: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+}
